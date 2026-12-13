@@ -45,7 +45,7 @@ Dashboard email features (templates, bots, campaigns, lists, mailboxes) are desc
 
 Attachments, cc/bcc, HTML body, templates, token lifetime and rate limits are not documented on the page and are not invented here. See [DOCUMENTATION_GAPS.md](DOCUMENTATION_GAPS.md).
 
-WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201234567890 · info@whats360.live
+WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201030741766 · info@whats360.live
 
 ## Contact / التواصل
 
